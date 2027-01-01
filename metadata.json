@@ -1,0 +1,6 @@
+{
+  "name": "DroidAction",
+  "description": "Single-page Android app studio with live mobile preview, ready-to-build Kotlin project files, and GitHub Actions APK workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
